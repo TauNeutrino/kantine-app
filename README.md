@@ -6,6 +6,8 @@
 
 Native Android App für die [Bessa Knapp-Kantine](https://web.bessa.app/knapp-kantine) – wochenbasierte Speiseplan-Übersicht mit DE/EN-Spracherkennung.
 
+> Das **Web-Bookmarklet** für Browser ist im Schwester-Repository: [github.com/TauNeutrino/kantine-overview](https://github.com/TauNeutrino/kantine-overview)
+
 ## Tech Stack
 
 | Bereich | Technologie |
